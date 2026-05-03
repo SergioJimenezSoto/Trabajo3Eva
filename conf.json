@@ -1,0 +1,6 @@
+{
+    "host": "db",
+    "dbname": "libreria",
+    "user": "root",
+    "pass": "test"
+}
